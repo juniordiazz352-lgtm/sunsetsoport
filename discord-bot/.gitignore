@@ -1,0 +1,6 @@
+node_modules/
+.env
+data/config.json
+data/forms.json
+data/tickets.json
+*.log
